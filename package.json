@@ -1,0 +1,22 @@
+{
+  "name": "js-first-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TatyanaKhaneeva/JS-first-test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TatyanaKhaneeva/JS-first-test/issues"
+  },
+  "homepage": "https://github.com/TatyanaKhaneeva/JS-first-test#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.9"
+  }
+}
